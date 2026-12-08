@@ -1,4 +1,3 @@
-"""
 from sklearn.feature_extraction.text import TfidfVectorizer, CountVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 import pandas as pd
@@ -79,4 +78,3 @@ else:
 
 st.divider()
 st.caption("created by Minseung Sagong as a part of personal project portfolio")
-"""
